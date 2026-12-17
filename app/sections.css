@@ -1,0 +1,566 @@
+/* Editorial sections */
+.heading {
+  text-align: center;
+  margin: 0 auto clamp(36px, 4vw, 65px);
+}
+.heading .eyebrow,
+.banner .eyebrow,
+.cta .eyebrow {
+  justify-content: center;
+}
+.banner,
+.cta {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  display: grid;
+  place-items: center;
+  text-align: center;
+}
+.banner {
+  min-height: clamp(360px, 48svh, 560px);
+  padding: calc(var(--header) + 60px) 5% 64px;
+}
+.banner img,
+.cta > img {
+  z-index: -2;
+}
+.banner::before {
+  background: linear-gradient(#070503c9, #0b0806a1 40%, #080807b3 82%, #080808);
+}
+.banner h1 {
+  font-size: clamp(54px, 6vw, 112px);
+}
+.banner small {
+  position: absolute;
+  right: var(--edge);
+  bottom: 20px;
+}
+.banner > div {
+  animation: enter 0.8s ease-out;
+}
+.intro,
+.film-feature,
+.contact,
+.booking {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  gap: 9%;
+}
+.image-pair {
+  position: relative;
+  aspect-ratio: 1/0.99;
+}
+.image-pair > div {
+  position: absolute;
+  inset: 0 23% 7% 0;
+}
+.image-pair > div + div {
+  inset: 49% 0 0 59%;
+  border: 7px solid var(--ink);
+  border-right: 0;
+  border-bottom: 0;
+}
+.intro h2,
+.film-feature h2,
+.booking h2,
+.contact h2 {
+  margin-bottom: 26px;
+}
+.intro p + p {
+  margin-top: 16px;
+}
+.values,
+.why ul {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 44px 10%;
+  margin-top: 70px;
+  padding-top: 54px;
+  border-top: 1px solid var(--rule);
+}
+.values h3 {
+  margin-bottom: 14px;
+}
+.crop {
+  position: relative;
+  overflow: hidden;
+  display: block;
+  aspect-ratio: 5/4;
+}
+.crop img,
+.masonry img {
+  transition: transform 0.85s cubic-bezier(0.2, 0.65, 0.3, 1);
+}
+.service:hover img,
+.crop:hover img,
+.film:hover img,
+.masonry button:hover img {
+  transform: scale(1.055);
+}
+.service-grid,
+.price-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 30px;
+}
+.service-grid:has(> :nth-child(5)) {
+  grid-template-columns: repeat(6, 1fr);
+}
+.service-grid:has(> :nth-child(5)) .service {
+  grid-column: span 2;
+}
+.service-grid .service:nth-child(4) {
+  grid-column: 2 / span 2;
+}
+.service {
+  background: #141311;
+  text-align: center;
+}
+.service .crop {
+  aspect-ratio: 1.16;
+}
+.service > div + div {
+  padding: 30px 8% 32px;
+}
+.service h3 {
+  margin-bottom: 13px;
+}
+.service p {
+  font-size: 15px;
+  min-height: 3.5em;
+}
+.service-icons {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 14px;
+  color: var(--gold);
+  margin: 22px auto 4px;
+}
+.service-icons svg {
+  width: 21px;
+}
+.service-icons span {
+  height: 14px;
+  width: 1px;
+  background: var(--rule);
+}
+.service-icons strong {
+  font-weight: 500;
+  font-size: 18px;
+}
+.service small {
+  font-size: 13px;
+  display: block;
+  color: var(--muted);
+}
+.service .text-link {
+  margin-top: 17px;
+}
+.coverage {
+  grid-template-columns: repeat(2, max-content);
+  justify-content: space-evenly;
+}
+.coverage > div > svg {
+  color: var(--gold);
+  width: 32px;
+  height: 32px;
+  margin-bottom: 16px;
+}
+.coverage li,
+.price li,
+.why li {
+  display: flex;
+  gap: 12px;
+  align-items: flex-start;
+  color: #dfd9cf;
+  font-size: 15px;
+}
+.coverage li + li,
+.price li + li {
+  margin-top: 9px;
+}
+.coverage li svg,
+.price li svg,
+.why li svg {
+  width: 17px;
+  height: 17px;
+  margin-top: 5px;
+  color: var(--gold);
+}
+.packages {
+  background: radial-gradient(ellipse at top, #221416, transparent 64%), #100e0e;
+}
+.packages .heading {
+  margin-bottom: 68px;
+}
+.price {
+  border: 1px solid var(--rule);
+  background: #11100f;
+}
+.price.gold {
+  border-color: var(--gold);
+  background: linear-gradient(162deg, #34181d, #171211 60%);
+}
+.price article {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  padding: 42px clamp(21px, 2.3vw, 42px) 34px;
+  text-align: center;
+  scroll-margin: 25px;
+}
+.price h3 {
+  font-size: 42px;
+}
+.price strong {
+  font: 500 36px/1.25 var(--serif);
+  color: var(--gold);
+  display: block;
+  margin: 10px 0;
+}
+.price p {
+  font-size: 14px;
+  min-height: 3.5em;
+  text-wrap: balance;
+}
+.price ul {
+  margin: 18px 0 34px;
+  padding-top: 24px;
+  border-top: 1px solid var(--rule);
+  text-align: left;
+}
+.price li {
+  font-size: 14px;
+}
+.price .btn {
+  margin-top: auto;
+  width: 100%;
+  padding-inline: 10px;
+}
+.price .ribbon {
+  position: absolute;
+  top: 0;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  padding: 9px 18px;
+  width: max-content;
+  max-width: 98%;
+  background: var(--gold);
+  color: #211710;
+  font-size: 10px;
+  letter-spacing: 0.13em;
+}
+.film-feature {
+  grid-template-columns: 1.35fr 1fr;
+  gap: 7%;
+}
+.film-feature .crop {
+  aspect-ratio: 1.45;
+}
+.why {
+  background: #100f0e;
+}
+.why ul {
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px 5%;
+  margin-top: 0;
+  padding-top: 42px;
+}
+.why li {
+  align-items: center;
+}
+.why li svg {
+  margin-top: 0;
+}
+.cta {
+  min-height: 410px;
+  padding: 88px 5%;
+}
+.cta::before {
+  background: linear-gradient(100deg, #080605cf, #1b120b80), #0003;
+}
+.cta .eyebrow::before {
+  display: none;
+}
+.cta h2 {
+  margin-bottom: 32px;
+}
+.contact .crop {
+  aspect-ratio: 1.2;
+}
+.contact .contact-links {
+  margin: 22px 0;
+}
+.contact-links a,
+.contact-links p {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-block: 6px;
+  overflow-wrap: anywhere;
+}
+.contact-links svg {
+  width: 16px;
+  color: var(--gold);
+}
+.contact-links a:hover {
+  color: var(--gold);
+}
+.socials {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0 14px;
+}
+.socials a {
+  gap: 3px;
+  font-size: 14px;
+}
+.socials svg {
+  width: 14px;
+}
+footer {
+  border-top: 1px solid var(--rule);
+  font-size: 14px;
+  color: var(--muted);
+}
+.footer-main {
+  display: grid;
+  grid-template-columns: 1.65fr 1fr 1.2fr 1.3fr 1.35fr;
+  gap: 3%;
+  padding: 75px 0 60px;
+}
+.footer-main .brand {
+  margin-bottom: 20px;
+}
+.footer-main > div:first-child p {
+  max-width: 220px;
+}
+.footer-main > div > a:not(.brand) {
+  display: block;
+  width: fit-content;
+  margin-bottom: 6px;
+}
+.footer-main a:hover {
+  color: var(--gold);
+}
+.footer-main h2 {
+  font: 500 16px/1.3 var(--sans);
+  letter-spacing: 0;
+  margin: 0 0 22px;
+  color: var(--paper);
+}
+.legal {
+  display: flex;
+  justify-content: space-between;
+  gap: 10px 24px;
+  flex-wrap: wrap;
+  padding: 24px 0 34px;
+  border-top: 1px solid var(--rule);
+  font-size: 12px;
+}
+footer .whatsapp {
+  position: fixed;
+  z-index: 10;
+  right: 18px;
+  bottom: 18px;
+  border: 1px solid var(--bright);
+  color: #fff;
+  background: #186d50;
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  box-shadow: 0 6px 22px #0006;
+}
+footer .whatsapp:hover {
+  transform: scale(1.08);
+}
+body:has(.whatsapp) .hero-controls {
+  right: max(95px, var(--edge));
+}
+
+@media (max-width: 1100px) {
+  .price-grid,
+  .service-grid {
+    gap: 16px;
+  }
+  .price li {
+    font-size: 13px;
+    gap: 8px;
+  }
+  .price h3 {
+    font-size: 38px;
+  }
+  .price article {
+    padding-inline: 16px;
+  }
+  .service p {
+    min-height: 5.25em;
+  }
+  .intro,
+  .contact {
+    gap: 6%;
+  }
+  .footer-main {
+    grid-template-columns: repeat(4, 1fr);
+    gap: 38px 4%;
+  }
+  .footer-main > div:first-child {
+    grid-column: 1/-1;
+    text-align: center;
+  }
+  .footer-main > div:first-child p {
+    margin: auto;
+    max-width: 500px;
+  }
+}
+@media (max-width: 940px) {
+  .service-grid,
+  .service-grid:has(> :nth-child(5)) {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 22px;
+  }
+  .service-grid:has(> :nth-child(5)) .service,
+  .service-grid .service:nth-child(4) {
+    grid-column: auto;
+  }
+  .service-grid .service:last-child {
+    grid-column: 1/-1;
+    width: calc(50% - 11px);
+    justify-self: center;
+  }
+  .price-grid {
+    grid-template-columns: 1fr;
+    gap: 38px;
+    max-width: 600px;
+    margin: auto;
+  }
+  .price article {
+    padding-inline: 9%;
+  }
+  .price p {
+    min-height: auto;
+  }
+  .price li {
+    font-size: 15px;
+    gap: 13px;
+  }
+  .why ul {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  .image-pair {
+    aspect-ratio: 0.77;
+  }
+  .film-feature .crop {
+    aspect-ratio: 0.85;
+  }
+}
+@media (max-width: 760px) {
+  .banner {
+    min-height: 325px;
+    padding: 125px 5% 62px;
+  }
+  .banner h1 {
+    font-size: clamp(43px, 9vw, 64px);
+  }
+  .banner .eyebrow {
+    letter-spacing: 0.16em;
+  }
+  .intro,
+  .film-feature,
+  .values,
+  .contact,
+  .booking {
+    grid-template-columns: 1fr;
+    gap: 42px;
+    align-items: start;
+  }
+  .image-pair {
+    aspect-ratio: 1.07;
+    max-width: 425px;
+    width: 100%;
+    margin: auto;
+  }
+  .film-feature .crop {
+    aspect-ratio: 1.45;
+  }
+  .values {
+    margin-top: 48px;
+  }
+  .coverage {
+    justify-items: center;
+  }
+  .coverage > div {
+    width: min(95%, 300px);
+  }
+  .footer-main {
+    grid-template-columns: 1fr 1fr;
+  }
+  .why li {
+    font-size: 14px;
+  }
+  .cta {
+    min-height: 325px;
+    padding: 64px 5%;
+  }
+}
+@media (max-width: 610px) {
+  .service-grid,
+  .service-grid:has(> :nth-child(5)) {
+    grid-template-columns: 1fr;
+    gap: 35px;
+  }
+  .service-grid .service:last-child {
+    width: 100%;
+  }
+  .service p {
+    min-height: auto;
+  }
+  .service > div + div {
+    padding: 26px 7%;
+  }
+  .why ul {
+    grid-template-columns: 1fr;
+    gap: 17px;
+    justify-items: start;
+    width: fit-content;
+    margin: auto;
+  }
+  .price li {
+    font-size: 14px;
+  }
+  .price article {
+    padding-inline: 7%;
+  }
+  .footer-main {
+    padding: 50px 0 40px;
+  }
+  .contact-links a {
+    font-size: 13px;
+  }
+  .footer-main h2 {
+    font-size: 15px;
+  }
+  body:has(.whatsapp) .hero-controls {
+    right: 77px;
+  }
+  body:has(.whatsapp) .arrows small {
+    position: absolute;
+    bottom: 50px;
+    right: 0;
+  }
+  body:has(.whatsapp) .slide-track button {
+    width: 4vw;
+  }
+}
+@media (max-width: 385px) {
+  .footer-main > div:nth-child(5) {
+    grid-column: 1/-1;
+  }
+  .footer-main > div:nth-child(4) {
+    grid-column: 1/-1;
+  }
+}

@@ -1,0 +1,6 @@
+Premkatha-Studio-source.zip
+docs/
+tests/
+.env*
+!.env.example
+*.log
