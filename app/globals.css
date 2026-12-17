@@ -881,3 +881,18 @@ svg {
     scroll-behavior: auto !important;
   }
 }
+
+
+.contact-links .whatsapp-contact {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: inherit;
+  text-decoration: none;
+}
+
+.contact-links .whatsapp-contact svg {
+  width: 18px;
+  height: 18px;
+  color: #25d366;
+}
