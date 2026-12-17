@@ -101,7 +101,8 @@ export function Footer() {
         </div>
       </div>
       {contacts.whatsapp && (
-        <a className="whatsapp" href={`${whatsappLink(contacts.whatsapp)}?text=${encodeURIComponent("Hello Premkatha Studio! 👋\n\nI am interested in your photography and videography services.\n\nCould you please share your available event packages, pricing and booking details?\n\nThank you!")}`} aria-label="Enquire on WhatsApp">
+        <a className="whatsapp" href={`${whatsappLink(contacts.whatsapp)}?text=${encodeURIComponent("Hello Premkatha Studio! 👋\n\nI am interested in your photography and videography services.\n\nCould you please share your available event packages, pricing and booking details?\n\nThank you!")}`} aria-label="Enquire on WhatsApp" target="_blank"
+    rel="noopener noreferrer">
           <MessageCircle />
         </a>
       )}
