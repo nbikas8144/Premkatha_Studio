@@ -15,17 +15,16 @@ export function ContactLinks() {
         </a>
       )}
       {contacts.whatsapp && (
-        <a href={`${whatsappLink(contacts.whatsapp)}?text=${encodeURIComponent("Hello Premkatha Studio! 👋\n\nI am interested in your photography and videography services.\n\nCould you please share your available event packages, pricing and booking details?\n\nThank you!")}`}>
+        <a className="whatsapp" href={`${whatsappLink(contacts.whatsapp)}?text=${encodeURIComponent("Hello Premkatha Studio! 👋\n\nI am interested in your photography and videography services.\n\nCould you please share your available event packages, pricing and booking details?\n\nThank you!")}`} aria-label="Enquire on WhatsApp">
           <MessageCircle />
-          WhatsApp
         </a>
       )}
-      {contacts.email && (
+      {/* {contacts.email && (
         <a href={"mailto:" + contacts.email}>
           <Mail />
           {contacts.email}
         </a>
-      )}
+      )} */}
       <p>
         <MapPin />
         {contacts.address || studio.areas.join(" · ")}
@@ -93,9 +92,9 @@ export function Footer() {
           <p>
             © {new Date().getFullYear()} {studio.name}. All rights reserved.
           </p>
-          {gallery.some((photo) => photo.preview) && (
+          {/* {gallery.some((photo) => photo.preview) && (
             <p>AI-generated previews are illustrative and do not show studio work.</p>
-          )}
+          )} */}
           {process.env.SHOW_DEVELOPER_CREDIT === "true" && (
             <p>Designed &amp; Developed by Vardhan Media Network</p>
           )}
