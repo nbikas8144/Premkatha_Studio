@@ -16,7 +16,7 @@ export function ContactLinks() {
       )}
 
       {contacts.whatsapp && (
-        <a className="whatsapp" href={whatsappLink(contacts.whatsapp)}>
+        <a href={whatsappLink(contacts.whatsapp)}>
           <MessageCircle />
         </a>
       )}
