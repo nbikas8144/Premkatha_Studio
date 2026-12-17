@@ -95,9 +95,9 @@ export function Footer() {
           {/* {gallery.some((photo) => photo.preview) && (
             <p>AI-generated previews are illustrative and do not show studio work.</p>
           )} */}
-          {process.env.SHOW_DEVELOPER_CREDIT === "true" && (
+          {/* {process.env.SHOW_DEVELOPER_CREDIT === "true" && (
             <p>Designed &amp; Developed by Vardhan Media Network</p>
-          )}
+          )} */}
         </div>
       </div>
       {contacts.whatsapp && (
