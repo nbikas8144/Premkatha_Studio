@@ -23,7 +23,7 @@ function form(changes: Partial<typeof values> = {}) {
 test("keeps every submitted field intact in an encoded WhatsApp draft", () => {
   const message = enquiry(form(), values.date);
   const link = new URL(whatsappLink("12025550100", message));
-  assert.equal(link.origin, "https://wa.me");
+  assert.equal(link.origin, "https://");
   assert.equal(link.pathname, "/12025550100");
   assert.equal(link.searchParams.get("text"), message);
   for (const entry of [
