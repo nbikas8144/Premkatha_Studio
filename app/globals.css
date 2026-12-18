@@ -896,3 +896,101 @@ svg {
   height: 18px;
   color: #25d366;
 }
+
+/* Background Music Button */
+
+.background-music {
+  position: fixed;
+  bottom: 24px;
+  left: 24px;
+  z-index: 999;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  padding: 12px 16px;
+  background: #111111;
+  color: #d4b778;
+  border: 1px solid #d4b778;
+  border-radius: 50px;
+  cursor: pointer;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.3);
+  transition: background 0.3s ease,
+              color 0.3s ease,
+              transform 0.3s ease;
+}
+
+.background-music:hover {
+  background: #d4b778;
+  color: #111111;
+  transform: translateY(-3px);
+}
+
+.background-music svg {
+  width: 19px;
+  height: 19px;
+  flex-shrink: 0;
+}
+
+/* Music Wave Animation */
+
+.music-wave {
+  display: flex;
+  align-items: center;
+  gap: 3px;
+  height: 22px;
+}
+
+.music-wave span {
+  width: 3px;
+  height: 5px;
+  background: currentColor;
+  border-radius: 5px;
+}
+
+.music-playing .music-wave span {
+  animation: musicWave 1s infinite ease-in-out;
+}
+
+.music-wave span:nth-child(2) {
+  animation-delay: 0.2s;
+}
+
+.music-wave span:nth-child(3) {
+  animation-delay: 0.4s;
+}
+
+.music-wave span:nth-child(4) {
+  animation-delay: 0.6s;
+}
+
+@keyframes musicWave {
+  0%, 100% {
+    height: 5px;
+  }
+
+  50% {
+    height: 20px;
+  }
+}
+
+/* Mobile Responsive */
+
+@media (max-width: 768px) {
+  .background-music {
+    bottom: 16px;
+    left: 16px;
+    padding: 10px 13px;
+  }
+
+  .background-music svg {
+    width: 17px;
+    height: 17px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .music-playing .music-wave span {
+    animation: none;
+  }
+}

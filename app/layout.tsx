@@ -9,6 +9,7 @@ import { Footer } from "@/components/footer";
 import { business } from "@/lib/seo";
 import { origin, canIndex } from "@/lib/config";
 import { studio } from "@/lib/studio";
+import { BackgroundMusic } from "@/components/background-music";
 
 export const metadata: Metadata = {
   metadataBase: origin ? new URL(origin) : undefined,
@@ -26,7 +27,10 @@ export default function Layout({ children }: { children: React.ReactNode }) {
           Skip to content
         </a>
         <Header />
-        <main id="content">{children}</main>
+        <main id="content">
+          {children}
+          <BackgroundMusic />
+        </main>
         <Footer />
         <script
           type="application/ld+json"
