@@ -16,15 +16,16 @@ export function ContactLinks() {
       )}
 
       {contacts.whatsapp && (
-        <a href={whatsappLink(contacts.whatsapp)} >
+        <a href={`${whatsappLink(contacts.whatsapp)}?text=${encodeURIComponent(
+            "Hello Premkatha Studio! 👋\n\nI am interested in your photography and videography services.\n\nCould you please share your available event packages, pricing and booking details?\n\nThank you!"
+          )}`} >
           <MessageCircle /> +{contacts.whatsapp}
         </a>
       )}
 
       {contacts.email && (
         <a href={"mailto:" + contacts.email}>
-          <Mail />
-          +{contacts.email}
+          <Mail />+{contacts.email}
         </a>
       )}
 
