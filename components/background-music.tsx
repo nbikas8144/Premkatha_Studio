@@ -12,7 +12,7 @@ export function BackgroundMusic() {
 
     if (!audio) return;
 
-    audio.volume = 0.35;
+    audio.volume = 0.2;
 
     const startMusic = async () => {
       try {
@@ -55,13 +55,14 @@ export function BackgroundMusic() {
   return (
     <>
       <audio
-        ref={audioRef}
-        src="/audio/wedding.mp3"
-        preload="none"
-        onPlay={() => setIsPlaying(true)}
-        onPause={() => setIsPlaying(false)}
-        onEnded={() => setIsPlaying(false)}
-      />
+  ref={audioRef}
+  src="/audio/wedding.mp3"
+  autoPlay
+  preload="auto"
+  onPlay={() => setIsPlaying(true)}
+  onPause={() => setIsPlaying(false)}
+  onEnded={() => setIsPlaying(false)}
+/>
 
       <button
         type="button"
