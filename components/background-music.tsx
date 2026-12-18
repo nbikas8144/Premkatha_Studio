@@ -12,7 +12,7 @@ export function BackgroundMusic() {
 
     if (!audio) return;
 
-    audio.volume = 0.2;
+    audio.volume = 0.21;
 
     const startMusic = async () => {
       try {
